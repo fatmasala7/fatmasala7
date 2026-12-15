@@ -169,7 +169,7 @@ I believe in continuous learning, experimentation, and learning by building.
 
 I'm always open to connecting with people interested in Data Science, Machine Learning, Artificial Intelligence, and Data Analytics.
 
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [Connect with me](www.linkedin.com/in/fatma-salah-eldin)
 - **GitHub:** [Explore my repositories](https://github.com/fatmasala7)
 
 ---
